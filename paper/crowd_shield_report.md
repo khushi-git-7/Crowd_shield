@@ -4,6 +4,10 @@
 github.com/khushi-git-7/Crowd_shield · huggingface.co/Khushi-7/crowd-shield-counting ·
 live demo: crowd-shield-india.streamlit.app
 
+*Crowd Shield began as a four-person final-year B.Tech project (Divya V, Shalini K, Keerthana R and
+the author) at Pandian Saraswathi Yadav Engineering College, Madurai, supervised by Ms. J. Valunteena.
+This report covers the second version, which the author built after graduating.*
+
 ## Abstract
 
 Crowd crushes happen when too many people stand in too little space and the crowd starts to
